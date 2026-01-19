@@ -114,7 +114,6 @@ const elements = {
   modalOverlay: document.querySelector('.menu-overlay'),
   closeModal: document.querySelector('.o-close'),
   gotItBtn: document.getElementById('gotItBtn'),
-  backProjectBtn: document.querySelector('.btn-back-project'),
   
   // Modal containers
   modalContainers: document.querySelectorAll('.modal-container'),
